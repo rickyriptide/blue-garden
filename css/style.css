@@ -257,6 +257,7 @@ nav li{
         border-width: 1px 0px 0px 1px;
         margin-left:auto;
         margin-right:auto;
+        transform: scale(1.2);
     }
  
     .controlimg:hover {
