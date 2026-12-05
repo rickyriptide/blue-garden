@@ -2,7 +2,7 @@ var video = document.querySelector(".video");
 
 window.addEventListener("load", function() {
 	console.log("Good job opening the window");
-	video.src = "images/i-wont-cry-tinyhabits.mov";
+	video.src = "images/i-wont-cry-tinyhabits.mp4";
 	video.autoplay = false;
 	video.loop = false;
 });
