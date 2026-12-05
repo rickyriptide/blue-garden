@@ -19,7 +19,7 @@ const playPauseImg = document.querySelector(".play-icon");
 playButton.addEventListener("click", function playVideo(){
     if (video.paused === true) {
         console.log("Play Video");
-        video.volume = volSlider.value / 100;
+
         playPauseImg.src="images/circle-pause.svg";
         video.play();
     }
