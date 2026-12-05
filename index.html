@@ -38,7 +38,9 @@
         <h1>blue_garden</h1>
     </header>
     <main id="main">
+
         <section class="container">
+
             <section class="right-now">
                 <h2><small>The</small> Right Now</h2>
                 <div class="text-box">
@@ -48,14 +50,47 @@
                     <p>obsessed with elise zakaria</p>
                 </div>
             </section>
+
             <section class="new-stuff">
                 <h2><small>The</small> New Stuff</h2>
+
+                <figure class="vid-player">
+                    <figcaption>Tiny Habits soundcheck: I Won't Cry by Remi Wolf</figcaption>
+                    <video class = "video" 
+                        autoplay="false" 
+                        width="640" 
+                        height="360" 
+                        id="player1" 
+                        preload="none"
+                        poster="images/thumbnail.png"
+                        src="images/i-wont-cry-tinyhabits.mov">
+                        
+                        <track src="captions_en.vtt" kind="captions" srclang="en" label="english_captions">	
+                            Your browser does not support HTML5 video.
+                    </video>
+                    <div class = "options">
+                        <button  id = "play"><img src="images/circle-play.svg" alt="Play/pause icon" class="play-icon"></button>
+                        <button  id = "skip-ahead"><img src="images/forward.svg" alt="Fast forward icon"></button>
+                        <button id = "rewind"><img src="images/backward.svg" alt="Rewind icon"></button>
+                        <div class="vol-combo">
+                            <button id="mute"><img src="images/volume-full.svg" alt="Mute button" class="mute-icon"></button>
+                            <input type="range" aria-label="Video volume" id="slider" min="0" max="100" value="100" step="10">
+                        </div>
+                    </div>
+                </figure> 
+                <div>
+                    <p class="vid-notes">they were so magical. i can't believe i was that close to them<br>
+                        also cinya's dimples killed me she's so beautiful #illegal</p>
+                </div>
+        
             </section>
+
             <section class="quote text-box">
                 <h2><small>The</small> Quote</h2>
                 <p class="quote-text">"in this nowhere bar<br> I black out like a dying star"</p>
                 <p class="quote-name">- Remi Wolf, <i>I Won't Cry</i></p>
             </section>
+
             <section class="hot-posts">
                 <h2><small>The</small> Hot Posts</h2>
                 <ul>
@@ -65,6 +100,7 @@
                     <li><img src="images/placeholder.jpg"></li>
                 </ul>
             </section>
+
             <section class="music-player">
                 <h2>Current Soundtrack</h2>
                 <div class="player">
@@ -114,9 +150,14 @@
                 </div>
                 </div>
             </section>
+
         </section>
+
     </main>
+
+    <script src="js/video.js"></script>
     <script src="js/hamburger-button.js"></script>
     <script src="js/music-player.js"></script>
+
 </body>
 </html>

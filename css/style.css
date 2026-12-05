@@ -275,16 +275,30 @@ input[type="range"]:focus {
   outline: none;
 }
  
+
+.options input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: #97e6d1;
+    height: 1rem;
+    width: 0.3rem;
+    transform: translateY(-6px);
+    box-shadow: none;
+    border: none;
+}
+
 input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  height: 21px;
-  width: 11px;
-  background: svg-load("https://raw.githubusercontent.com/jdan/98.css/main/icon/indicator-horizontal.svg");
-  transform: translateY(-8px);
-  box-shadow: none;
-  border: none;
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: #ffffff;
+    height: 1rem;
+    width: 0.3rem;
+    transform: translateY(-6px);
+    box-shadow: none;
+    border: none;
 }
  
+/*thumb slider stuff*/
 input[type="range"].has-box-indicator::-webkit-slider-thumb {
   background: svg-load("https://raw.githubusercontent.com/jdan/98.css/main/icon/indicator-rectangle-horizontal.svg");
   transform: translateY(-10px);
@@ -312,6 +326,7 @@ input[type="range"].has-box-indicator::-moz-range-thumb {
   background: svg-load("https://raw.githubusercontent.com/jdan/98.css/main/icon/indicator-rectangle-horizontal.svg");
   transform: translateY(0px);
 }
+/*thumb slider stuff end*/
  
 input[type="range"]::-webkit-slider-runnable-track {
   width: 100%;
@@ -559,3 +574,90 @@ input[type=range] {
         margin-top: 10px;
         margin-bottom: 20px;
     }
+
+
+.video{
+	display: block;
+	width: 90%;
+    height: auto;
+	border: 2px inset black;
+	margin: 0 auto;
+}
+
+figcaption{
+	text-align: center;
+    padding: 10px;
+    color:#000000;
+    font-weight: 600;
+}
+
+.options{
+    display: grid;
+    grid-template-columns: 1fr 0.25fr 1fr 0.25fr 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
+}
+#rewind{
+    grid-column: 2/3;
+    grid-row: 1/2;
+    padding: 0 5px;
+}
+#play{
+    grid-column: 3/4;
+    padding: 0 5px;
+}
+#skip-ahead{
+    grid-column: 4/5;
+    grid-row: 1/2;
+    padding: 0 5px;
+}
+.vol-combo{
+    grid-column: 5/6;
+    display: grid;
+    grid-template-columns: 0.1fr 0.9fr;
+}
+#mute{
+    display: inline-block;
+    padding: 0px;
+}
+#mute img{
+    width: 60%;
+}
+#slider{
+    display: inline-block;
+    width: 90%;
+}
+
+.options button{
+    border: none;
+    background: none;
+    box-shadow: none;
+    filter: drop-shadow(2px 1px 1px rgb(0, 0, 0, 0.2));
+}
+.options button:active, .options button:hover, .options button:focus, .options input:active, .options input:focus, .options input:hover{
+    border: none;
+    box-shadow: none;
+    background:none;
+    outline: none;
+    outline-offset: none;
+}
+
+.options button:hover, .options button:focus, .options input:focus, .options input:hover{
+    filter: drop-shadow(2px 1px 1px hotpink);
+}
+
+.vid-player{
+    background: linear-gradient(to right, #c0c0c0, #6b6f6f);
+    padding-bottom: 5px;
+    border: 2px solid #97e6d1;
+    border-radius: 20px;
+    box-shadow: 2px 2px 1px white inset;
+    filter: drop-shadow(2px 1px 1px white);
+}
+
+.vid-notes{
+    color: white;
+    padding: 10px 5px;
+}
+
+
