@@ -1,10 +1,16 @@
 var video = document.querySelector(".video");
+const playButton = document.getElementById("play");
+const volSlider = document.getElementById("slider");
+const playPauseImg = document.querySelector(".play-icon");
 
 window.addEventListener("load", function() {
 	console.log("Good job opening the window");
 	video.src = "images/i-wont-cry-tinyhabits.mp4";
 	video.autoplay = false;
 	video.loop = false;
+    video.muted = true;
+    volSlider.value = 0;
+    muteImg.src="images/volume-xmark.svg";
 });
 
 video.addEventListener("ended", function endOfVid(){
@@ -12,22 +18,16 @@ video.addEventListener("ended", function endOfVid(){
     playPauseImg.src="images/circle-play.svg";
 })
 
-const playButton = document.getElementById("play");
-const volSlider = document.getElementById("slider");
-const playPauseImg = document.querySelector(".play-icon");
-
 playButton.addEventListener("click", function playVideo(){
     if (video.paused === true) {
         console.log("Play Video");
         playPauseImg.src="images/circle-pause.svg";
         video.play();
-        alert("video played");
     }
     else {
         console.log("Pause Video");
         playPauseImg.src="images/circle-play.svg";
 	    video.pause();
-        alert("video paused");
     }
 	
 })
@@ -82,10 +82,12 @@ muteButton.addEventListener("click", function muteUnmute(){
         muteImg.src="images/volume-xmark.svg";
 	}
 	else {
+        console.log("unmuting video");
 		video.muted = false;
         muteImg.src="images/volume-full.svg";
         if (video.volume === 0) {
             video.volume = 0.1;
+            volSlider.value = 10;
         }
 	}
 })
