@@ -18,13 +18,13 @@ const playPauseImg = document.querySelector(".play-icon");
 
 playButton.addEventListener("click", function playVideo(){
     if (video.paused === true) {
-        console.log("Play Video");
+
 
         playPauseImg.src="images/circle-pause.svg";
         video.play();
     }
     else {
-        console.log("Pause Video");
+
         playPauseImg.src="images/circle-play.svg";
 	    video.pause();
     }
