@@ -25,7 +25,7 @@ playButton.addEventListener("click", function playVideo(){
         playPauseImg.src="images/circle-pause.svg";
 
         video.play().catch((error) => {
-            alert("Playback failed:", error.name, error.message);
+            alert("Playback failed:" + error.name + error.message);
         })
     }
     else {
