@@ -6,6 +6,7 @@ const playPauseImg = document.querySelector(".play-icon");
 window.addEventListener("load", function() {
 	console.log("Good job opening the window");
 	video.src = "images/i-wont-cry-tinyhabits.mp4";
+    video.load();
 	video.autoplay = false;
 	video.loop = false;
     video.muted = true;
@@ -22,7 +23,10 @@ playButton.addEventListener("click", function playVideo(){
     if (video.paused === true) {
         console.log("Play Video");
         playPauseImg.src="images/circle-pause.svg";
-        video.play();
+
+        video.play().catch((error) => {
+            alert("Playback failed:", error.name, error.message);
+        })
     }
     else {
         console.log("Pause Video");
@@ -85,6 +89,7 @@ muteButton.addEventListener("click", function muteUnmute(){
         console.log("unmuting video");
 		video.muted = false;
         muteImg.src="images/volume-full.svg";
+        volSlider.value = video.volume * 100;
         if (video.volume === 0) {
             video.volume = 0.1;
             volSlider.value = 10;
