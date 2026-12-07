@@ -2,14 +2,20 @@
     position: absolute;
     top: -50px;
     z-index: 1000;
+    background: #ffffff;
+    padding: 5px;
 }
 .skip:focus{
     top: 25px;
 }
 
+.desktop-music{
+    display: none;
+}
+
 body{
     font-family: "Blinker", Verdana, sans-serif;
-    background: rgb(14, 92, 94);
+    background: #0e5c5e;
 }
 
 header{
@@ -28,6 +34,9 @@ li a{
     text-decoration: none;
     color: #084268;
 }
+li a:hover, li a:focus{
+    color: #5ba7b3;
+}
 .active{
     color: #5908AA;
     padding: 3px;
@@ -38,6 +47,10 @@ h1{
     grid-row: 1/2;
     align-self: center;
     font-size: 2em;
+}
+h1 a{
+    text-decoration: none;
+    color: #0e5c5e;
 }
 nav{
     grid-column: 2/-1;
@@ -71,6 +84,7 @@ h2{
     font-size: 1.5em;
     text-transform: uppercase;
     padding: 5px;
+    padding-bottom: 10px;
 }
 h3{
     padding-bottom: 5px;
@@ -86,9 +100,10 @@ i{
     font-style: italic;
 }
 .quote-name{
-    padding-top: 100px;
+    padding: 5px;
     font-size: 80%;
     text-align: right;
+    align-self: end;
 }
 
 .right-now{
@@ -100,10 +115,25 @@ i{
     grid-column: 1/-1;
     grid-row: 1 / span 2;
 }
+.new-stuff a{
+    display: block;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: inherit;
+    font-size: inherit;
+    padding: 10px;
+    color: #000000;
+    background-color: #97e6d1;
+    box-shadow: inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px grey,inset 2px 2px #dfdfdf;
+}
 
 .quote{
     grid-column: 3/-1;
     grid-row: span 1;
+    display: grid;
 }
 
 .hot-posts{
@@ -126,7 +156,7 @@ i{
 .right-now .text-box{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 0.9fr 1fr 1fr 1fr;
+    grid-template-rows: 0.9fr 1fr 1fr 1fr 0.5fr;
     height: 70%;
 }
 .right-now .text-box img{
@@ -139,16 +169,39 @@ i{
 .right-now .text-box h3{
     grid-column: 2/4;
     grid-row: 2/3;
-
     font-size: 1.2em;
 }
 .right-now .text-box p{
     grid-row: 3/5;
     grid-column: 1/-1;
 }
+.right-now .text-box p:last-child{
+    grid-row: 5/6;
+    align-self: end;
+    font-weight: 600;
+    color: #5908AA;
+}
+strong{
+    font-weight: 700;
+    color: #0e5c5e;
+}
 .right-now #date{
     grid-column: 2/4;
     grid-row: 1/2;
+}
+.text-box-split{
+    color: black;
+    background: linear-gradient(#9fd5d6, #caeded, #caeded, #9fd5d6);
+    font-size: 80%;
+    grid-column: 1/-1;
+    margin: 0px -5px;
+    grid-row: 3/5;
+    padding: 5px;
+}
+.right-now .text-box-split p:first-child{
+    color: #4b4f4f;
+    font-weight: 400;
+    font-size: 1.2em;
 }
 
 .hot-posts img{
@@ -169,33 +222,6 @@ i{
 .music-player{
     grid-column: 1/-1;
 }
-
-@media screen and (min-width: 1024px) {
-    .container{
-        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
-    }
-
-    .right-now{
-        grid-column: 1/2;
-        grid-row: 1/4;
-    }
-
-    .new-stuff{
-        grid-column: 2/-1;
-        grid-row: 1/3;
-    }
-
-    .quote{
-        grid-column: 2/-1;
-    }
-
-    .hot-posts{
-        grid-column: 1/-1;
-    }
-}
-
-
 
 
 .hamburger-button{
@@ -224,7 +250,7 @@ span{
     font-weight: 600;
 }
 
-#site-navigation{
+#site-navigation, .menu-hidden{
     display: none
 }
 #site-navigation.expanded{
@@ -648,7 +674,7 @@ figcaption{
 
 .vid-player{
     background: linear-gradient(to right, #c0c0c0, #6b6f6f);
-    padding-bottom: 5px;
+    padding: 5px 0px;
     border: 2px solid #97e6d1;
     border-radius: 20px;
     box-shadow: 2px 2px 1px white inset;
@@ -660,4 +686,139 @@ figcaption{
     padding: 10px 5px;
 }
 
+.sr-only{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 
+
+
+@media screen and (min-width: 1024px) {
+    .container{
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        margin: 30px;
+    }
+    header{
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    h1{
+        grid-column: 1/2;
+        background: linear-gradient(#5908AA, #7c4cac, #9a72bf, #7c4cac, #5908AA);
+        padding: 20px 5px;
+        border: 2px solid #5908AA;
+        border-radius: 20px;
+    }
+    h1 a{
+        text-decoration: none;
+        color: #e0f4ef;
+    }
+    h2{
+        font-size: 2em;
+    }
+
+    .primary-navigation{
+        display: none;
+    }
+    #desktop-nav{
+        display: block;
+        position: static;
+        border-radius: 0px 20px 0px 0px;
+        grid-column: 2/7;
+    }
+    #desktop-nav ul{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        border-radius: 0px 20px 0px 0px;
+        justify-items: center;
+        background: linear-gradient(#5908AA, #7c4cac, #9a72bf, #7c4cac, #5908AA);
+    }
+    #desktop-nav li{
+        display: inline;
+        padding: 5px;
+        margin: 0;
+    }
+    #desktop-nav li a{
+        color: #ffffff;
+    }
+    #desktop-nav li .active{
+        color: #caff74;
+        border-color: #caff74;
+    }
+
+    .right-now{
+        grid-column: 1/3;
+        grid-row: 1/2;
+    }
+
+    .new-stuff{
+        grid-column: 3/-1;
+        grid-row: 1/3;
+    }
+
+    .quote{
+        grid-column: 1/3;
+        grid-row: 2/3;
+    }
+    .quote-text{
+        padding: 5px;
+        line-height: 120%;
+    }
+    .quote-name{
+        padding: 10px;
+    }
+    
+    .vid-player .options{
+        grid-template-columns: 1fr 0.4fr 1fr 0.4fr 1fr;
+    }
+    .vid-player #play{
+        width: 70%;
+        justify-self: center;
+    }
+    .vid-player #skip-ahead{
+        width: 120%;
+        justify-self: center;
+    }
+    .vid-player #rewind{
+        width: 120%;
+        justify-self: center;
+    }
+
+    .vid-notes{
+        font-size: 1.2em;
+        line-height: 120%;
+        padding: 20px 5px;
+    }
+    .new-stuff a{
+        margin-top: 15px;
+    }
+
+    .hot-posts{
+        grid-column: 1/-1;
+    }
+
+    .music-player{
+        position: absolute;
+        top: -10px;
+        right: 5px;
+        z-index: 1001;
+        transform: scale(0.75);
+        background: none;
+        border: none;
+    }
+    .music-player h2{
+        display: none;
+    }
+
+    .text-box{
+        font-size: 1.2em;
+    }
+}

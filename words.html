@@ -3,22 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Words</title>
+    <title>Iris's Time Capsule</title>
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Blinker:wght@100;200;300;400;600;700;800;900&display=swap" rel="stylesheet">
-</head>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png">
 </head>
 <body>
+    
     <header>
         <a class="skip" href="#main">Skip to Main Content</a>
             <div id="primary-navigation" class="primary-navigation">
                 <div class="hamburger-button-wrapper">
                     <button class="hamburger-button" id="hamburger-button" aria-controls="site-navigation"
                         aria-expanded="false">
-                        <span id="btn-txt" class="visually-hidden">Menu</span>
+                        <span id="btn-txt">Menu</span>
                         <svg class="lines" viewBox="0 0 100 100">
                             <rect class="line top" y="28" x="10" rx="5"></rect>
                             <rect class="line middle" y="47" x="10" rx="5"></rect>
@@ -35,8 +41,65 @@
                     </ul>
                 </nav>
             </div>
-        <h1>Iris's Time Capsule</h1>
+            <nav id="desktop-nav" class="menu-hidden">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="words.html" class="active">Words</a></li>
+                    <li><a href="mp3.html">mp3</a></li>
+                </ul>
+            </nav>
+        <h1><a href="index.html">blue_garden</a></h1>
     </header>
+    <main id="main">
+        <div class="music-player">
+                    <div class="window">
+                        <div class="title-bar">
+                            <div class="title-bar-text"><sub><img class="titlebaricon" src="https://files.catbox.moe/tg55zp.png" alt="cd player icon"></sub> mp3 player</div>
+                            <div class="title-bar-controls">
+                            <button aria-label="Minimize"></button>
+                            <button aria-label="Maximize"></button>
+                            <button aria-label="Close"></button>
+                            </div>
+                        </div>
+                    <div class="window-body">
+                        <div class="flex">
+                    <div id="imagestyle"><img class="ic" src="images/music-player-img.png" alt="cover picture for music player"></div>
+                        <div id="musicplayer">
+                            <div class="songtitlewindow">
+                                <div class="flex"><marquee scrollamount="4" class="songtitle"></marquee><div class="songtitlearrow"></div></div>
+                            </div>
+                    
+                    <div class="seeking">
+                                <div class="current-time">00:00</div>
+                    
+                                <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+                    
+                                <div class="total-duration">0:00</div>
+                            </div>
+                    
+                            <table class="controls">
+                                <tr>
+                                    <td>
+                                        <div class="prev-track" onclick="prevTrack()"><button><img src="https://files.catbox.moe/hhoh1h.png" alt="Previous track icon" class="controlimg"></button></div>
+                                    </td>
+                                    <td>
+                                        <div class="playpause-track" onclick="playpauseTrack()" ><button><img src="https://files.catbox.moe/w93riq.png" alt="Play/pause icon" class="controlimg"></button></div>
+                                    </td>
+                                    <td>
+                                        <div class="next-track" onclick="nextTrack()"><button><img src="https://files.catbox.moe/p4q9gf.png" alt="Next track icon" class="controlimg"></button></div>
+                                    </td>
+                                </tr>
+                            </table>
+                    
+                            <audio id="music" src="https://files.catbox.moe/mx9mi8.mp3"></audio> 
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+    </main>
     <script src="js/hamburger-button.js"></script>
+    <script src="js/music-player.js"></script>
 </body>
 </html>

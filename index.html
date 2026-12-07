@@ -41,7 +41,15 @@
                     </ul>
                 </nav>
             </div>
-        <h1>blue_garden</h1>
+            <nav id="desktop-nav" class="menu-hidden">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="words.html">Words</a></li>
+                    <li><a href="mp3.html">mp3</a></li>
+                </ul>
+            </nav>
+        <h1><a href="index.html">blue_garden</a></h1>
     </header>
     <main id="main">
 
@@ -50,10 +58,13 @@
             <section class="right-now">
                 <h2><small>The</small> Right Now</h2>
                 <div class="text-box">
-                    <img src="images/profile_pic.jpg">
+                    <img src="images/profile_pic.jpg" alt="Iris's profile picture, a selfie with sunglasses on">
                     <h3>Iris's<br> Newest Update:</h3>
                     <p id="date" class="date">03-Dec-26   12:33AM</p>
-                    <p>obsessed with elise zakaria</p>
+                    <div class="text-box-split">
+                        <p>obsessed with elise zakaria</p>
+                    </div>
+                    <p><strong>Feeling: </strong>in love 😍</p>
                 </div>
             </section>
 
@@ -88,6 +99,7 @@
                     <p class="vid-notes">they were so magical. i can't believe i was that close to them<br>
                         also cinya's dimples killed me she's so beautiful #illegal</p>
                 </div>
+                <a href="">Check out this hot new video!</a>
         
             </section>
 
@@ -100,10 +112,10 @@
             <section class="hot-posts">
                 <h2><small>The</small> Hot Posts</h2>
                 <ul>
-                    <li><img src="images/placeholder.jpg"></li>
-                    <li><img src="images/placeholder.jpg"></li>
-                    <li><img src="images/placeholder.jpg"></li>
-                    <li><img src="images/placeholder.jpg"></li>
+                    <li><img src="images/placeholder.jpg" alt="Placeholder image"></li>
+                    <li><img src="images/placeholder.jpg" alt="Placeholder image"></li>
+                    <li><img src="images/placeholder.jpg" alt="Placeholder image"></li>
+                    <li><img src="images/placeholder.jpg" alt="Placeholder image"></li>
                 </ul>
             </section>
 
@@ -138,13 +150,13 @@
                             <table class="controls">
                                 <tr>
                                     <td>
-                                        <div class="prev-track" onclick="prevTrack()"><button><img src="https://files.catbox.moe/hhoh1h.png" class="controlimg"></button></div>
+                                        <div class="prev-track" onclick="prevTrack()"><button><img src="https://files.catbox.moe/hhoh1h.png" alt="Previous track icon" class="controlimg"></button></div>
                                     </td>
                                     <td>
-                                        <div class="playpause-track" onclick="playpauseTrack()" ><button><img src="https://files.catbox.moe/w93riq.png" class="controlimg"></button></div>
+                                        <div class="playpause-track" onclick="playpauseTrack()" ><button><img src="https://files.catbox.moe/w93riq.png" alt="Play/pause icon" class="controlimg"></button></div>
                                     </td>
                                     <td>
-                                        <div class="next-track" onclick="nextTrack()"><button><img src="https://files.catbox.moe/p4q9gf.png" class="controlimg"></button></div>
+                                        <div class="next-track" onclick="nextTrack()"><button><img src="https://files.catbox.moe/p4q9gf.png" alt="Next track icon" class="controlimg"></button></div>
                                     </td>
                                 </tr>
                             </table>
