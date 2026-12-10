@@ -1,4 +1,4 @@
-var video = document.querySelector(".video");
+const video = document.querySelector(".video");
 const playButton = document.getElementById("play");
 const volSlider = document.getElementById("slider");
 const playPauseImg = document.querySelector(".play-icon");

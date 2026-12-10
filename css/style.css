@@ -9,6 +9,10 @@
     top: 25px;
 }
 
+a:focus{
+    border: 2px solid hotpink;
+}
+
 .desktop-music{
     display: none;
 }
@@ -136,6 +140,7 @@ i{
     grid-column: 3/-1;
     grid-row: span 1;
     display: grid;
+    grid-template-rows: 0.5fr 1fr 1fr 0.5fr;
 }
 
 .hot-posts{
@@ -487,6 +492,7 @@ input[type=range] {
  
     input[type=range]:focus {
         outline: none;
+        border: 2px solid hotpink;
     }
  
     /* settings for chrome browsers */
@@ -546,9 +552,9 @@ input[type=range] {
         background-image:url(https://files.catbox.moe/f5e8np.png);
         height:21px;
         width:21px;
-        position:relative;
-        top:2px;
-        left:-2px;
+        position:fixed;
+        top:27px;
+        right:6px;
         border:0px solid transparent;
         border-width:0px 0px 0px 0px;
     }
@@ -567,6 +573,9 @@ input[type=range] {
         width:100%;
         position:relative;
         bottom:10px;
+    }
+    .controls button:focus{
+        border: 2px solid hotpink;
     }
  
     .controls td {
@@ -684,7 +693,7 @@ figcaption{
     margin: 5px;
 }
 
-.vid-notes{
+p.vid-notes{
     color: white;
     padding: 10px 5px;
 }
@@ -703,7 +712,7 @@ figcaption{
 /*VIDEO PLAYER STYLING END*/
 
 
-/*DESKTOP BREAKPOINT*/
+/*DESKTOP BREAKPOINT - HOME*/
 @media screen and (min-width: 1024px) {
     .container{
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
@@ -775,9 +784,13 @@ figcaption{
     .quote-text{
         padding: 5px;
         line-height: 120%;
+        font-size: 1.2em;
+        grid-row: 2/4;
     }
     .quote-name{
         padding: 10px;
+        font-size: 1.2em;
+        grid-row: 4/5;
     }
     
     .vid-player .options{
@@ -795,15 +808,17 @@ figcaption{
         width: 120%;
         justify-self: center;
     }
-
+    figcaption{
+        font-size: 1.3em;
+    }
     .vid-notes{
-        font-size: 1.5em;
+        font-size: 1.3em;
         line-height: 120%;
         padding: 10px 5px 20px 5px;
     }
     .new-stuff a{
         margin-top: 15px;
-        font-size: 1.5em;
+        font-size: 1.3em;
     }
 
     .hot-posts{
@@ -854,6 +869,13 @@ figcaption{
 .gallery-card{
     box-shadow: 1px 1px 1px rgb(255, 177, 216);
 }
+.gallery-card:hover, .gallery-card:focus{
+    filter: drop-shadow(2px 2px 2px #97e6d1);
+}
+.gallery-card a:focus{
+    border: none;
+    filter: drop-shadow(2px 1px 1px #17ff55);
+}
 .music-mobile{
     grid-column: 1/-1;
     justify-items: center;
@@ -864,6 +886,7 @@ figcaption{
     grid-column: 1/-1;
     text-align: center;
     padding-bottom: 0;
+    text-transform: lowercase;
 }
 .gallery-card img, .gallery-card video{
     max-width: 100%;
@@ -989,6 +1012,20 @@ figcaption{
     margin: 5px;
     background: #ffffff44;
 }
+.song-card:hover, .song-card:focus, .song-card button:focus{
+    background: #689192;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .song-card button img{
+        transition: transform 0.5s ease-in-out;
+    }
+    .song-card button img:hover{
+        transform: rotate(360deg);
+    }
+}
+    
+
 .song-card button{
     display: block;
     margin: auto;
@@ -998,12 +1035,19 @@ figcaption{
     color: white;
     font-family: "Blinker", Verdana, sans-serif;
     font-size: 1em;
+    padding: 5px;
 }
 .song-card button img{
     max-width: 90%;
     height: auto;
     padding: 5px;
-    margin: auto;
+    margin: 0 auto;
+}
+.song-card h4{
+    font-family: inherit;
+    font-size: 1.2em;
+    color: #4B4F4F;
+    font-weight: 600;
 }
 
 /*MODAL WINDOW STYLING*/
@@ -1096,6 +1140,9 @@ figcaption{
     }
     .modal-body p:last-child{
         text-align: end;
+    }
+    .song-card button{
+        font-size: 1.3em;
     }
 
 }

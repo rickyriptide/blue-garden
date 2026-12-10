@@ -79,7 +79,7 @@
             curr_track.load();
  
             // update details of the track
-            track_name.textContent = "playing " + (track_index + 1) + " of " + track_list.length + ": " + track_list[track_index].name;
+            track_name.textContent = track_list[track_index].name;
  
             // set an interval of 1000 milliseconds for updating the seek slider
             updateTimer = setInterval(seekUpdate, 1000);
