@@ -15,11 +15,12 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192x192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png">
+    <link href="dist/css/lightbox.css" rel="stylesheet" />
 </head>
 <body>
     
     <header>
-        <a class="skip" href="#main">Skip to Main Content</a>
+        <a class="skip" href="#gallery-main">Skip to Main Content</a>
             <div id="primary-navigation" class="primary-navigation">
                 <div class="hamburger-button-wrapper">
                     <button class="hamburger-button" id="hamburger-button" aria-controls="site-navigation"
@@ -34,7 +35,7 @@
                 </div>
                 <nav id="site-navigation" class="menu-hidden">
                     <ul>
-                        <li><a href="index.html"">Home</a></li>
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="gallery.html" class="active">Gallery</a></li>
                         <li><a href="words.html">Words</a></li>
                         <li><a href="mp3.html">mp3</a></li>
@@ -51,55 +52,354 @@
             </nav>
         <h1><a href="index.html">blue_garden</a></h1>
     </header>
-    <main id="main">
-        <div class="music-player">
-                    <div class="window">
-                        <div class="title-bar">
-                            <div class="title-bar-text"><sub><img class="titlebaricon" src="https://files.catbox.moe/tg55zp.png" alt="cd player icon"></sub> mp3 player</div>
-                            <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                            </div>
+    <main id="gallery-main">
+        <section class="page-container">
+
+                <section class="gallery-container">
+                    <h2>gallery</h2>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
                         </div>
-                    <div class="window-body">
-                        <div class="flex">
-                    <div id="imagestyle"><img class="ic" src="images/music-player-img.png" alt="cover picture for music player"></div>
-                        <div id="musicplayer">
-                            <div class="songtitlewindow">
-                                <div class="flex"><marquee scrollamount="4" class="songtitle"></marquee><div class="songtitlearrow"></div></div>
-                            </div>
-                    
-                    <div class="seeking">
-                                <div class="current-time">00:00</div>
-                    
-                                <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
-                    
-                                <div class="total-duration">0:00</div>
-                            </div>
-                    
-                            <table class="controls">
-                                <tr>
-                                    <td>
-                                        <div class="prev-track" onclick="prevTrack()"><button><img src="https://files.catbox.moe/hhoh1h.png" alt="Previous track icon" class="controlimg"></button></div>
-                                    </td>
-                                    <td>
-                                        <div class="playpause-track" onclick="playpauseTrack()" ><button><img src="https://files.catbox.moe/w93riq.png" alt="Play/pause icon" class="controlimg"></button></div>
-                                    </td>
-                                    <td>
-                                        <div class="next-track" onclick="nextTrack()"><button><img src="https://files.catbox.moe/p4q9gf.png" alt="Next track icon" class="controlimg"></button></div>
-                                    </td>
-                                </tr>
-                            </table>
-                    
-                            <audio id="music" src="https://files.catbox.moe/mx9mi8.mp3"></audio> 
-                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
                         </div>
                     </div>
-                </div>
-                </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="wall-info">
+                            <a href="images/placeholder.jpg" 
+                                data-lightbox="pic-1"
+                                data-title="a random pic of something"
+                                data-alt="placeholder image">
+                                <img src="images/placeholder.jpg" alt="placeholder image">
+                            </a>
+                            <p class="date">12/9/26</p>
+                        </div>
+                        <div class="expanded-info">
+                            <h3 class="media-caption"></h3>
+                        </div>
+                    </div>
+                    
+                </section>
+
+                <section class="music-mobile">
+                    <div class="music-player">
+                        <div class="window">
+                            <div class="title-bar">
+                                <div class="title-bar-text"><sub><img class="titlebaricon" src="https://files.catbox.moe/tg55zp.png" alt="cd player icon"></sub> Current Soundtrack</div>
+                                <div class="title-bar-controls">
+                                <button aria-label="Minimize"></button>
+                                <button aria-label="Maximize"></button>
+                                <button aria-label="Close"></button>
+                                </div>
+                            </div>
+                        <div class="window-body">
+                            <div class="flex">
+                        <div id="imagestyle"><img class="ic" src="images/music-player-img.png" alt="cover picture for music player"></div>
+                            <div id="musicplayer">
+                                <div class="songtitlewindow">
+                                    <div class="flex"><marquee scrollamount="4" class="songtitle"></marquee><div class="songtitlearrow"></div></div>
+                                </div>
+                        
+                        <div class="seeking">
+                                    <div class="current-time">00:00</div>
+                        
+                                    <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+                        
+                                    <div class="total-duration">0:00</div>
+                                </div>
+                        
+                                <table class="controls">
+                                    <tr>
+                                        <td>
+                                            <div class="prev-track" onclick="prevTrack()"><button><img src="https://files.catbox.moe/hhoh1h.png" alt="Previous track icon" class="controlimg"></button></div>
+                                        </td>
+                                        <td>
+                                            <div class="playpause-track" onclick="playpauseTrack()" ><button><img src="https://files.catbox.moe/w93riq.png" alt="Play/pause icon" class="controlimg"></button></div>
+                                        </td>
+                                        <td>
+                                            <div class="next-track" onclick="nextTrack()"><button><img src="https://files.catbox.moe/p4q9gf.png" alt="Next track icon" class="controlimg"></button></div>
+                                        </td>
+                                    </tr>
+                                </table>
+                        
+                                <audio id="music" src="https://files.catbox.moe/mx9mi8.mp3"></audio> 
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </section>
+        </section>
     </main>
     <script src="js/hamburger-button.js"></script>
     <script src="js/music-player.js"></script>
+    <script src="dist/js/lightbox-plus-jquery.js"></script>
+    <script>
+        lightbox.option({
+            "fadeDuration": 0,
+            "imageFadeDuration": 0,
+            "resizeDuation": 0,
+            "positionFromTop": 150
+        })
+    </script>
 </body>
 </html>
