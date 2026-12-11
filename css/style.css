@@ -173,8 +173,24 @@ i{
 }
 .hot-posts img{
     max-width: 90%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1/1;
     display: block;
     margin: 5px auto;
+    border: 2px inset #ffb1d8;
+}
+.hot-posts a{
+    text-decoration: none;
+    color: white;
+}
+.hot-posts a:focus{
+    border: none;
+}
+.hot-posts a:hover, .hot-posts a:focus{
+    .hot-card{
+        background: linear-gradient(#9708aa, #a34cac, #b972bf, #a34cac, #9708aa);
+    }
 }
 .hot-posts .hot-card{
     background: linear-gradient(#5908AA, #7c4cac, #9a72bf, #7c4cac, #5908AA);
@@ -186,7 +202,7 @@ i{
     margin: 5px;
 }
 .hot-card h3{
-    font-size: 1.2em;
+    font-size: 1em;
     text-align: center;
     margin-top: 5px;
 }
@@ -848,6 +864,9 @@ p.vid-notes{
     .hot-posts .hot-card{
         max-width: 100%;
     }
+    .hot-card h3{
+        font-size: 1.2em;
+    }
 
     .music-player{
         position: absolute;
@@ -905,7 +924,6 @@ p.vid-notes{
 
 #gallery-main h2{
     grid-column: 1/-1;
-    text-align: center;
     padding-bottom: 10px;
     text-transform: lowercase;
 }
@@ -965,6 +983,7 @@ p.vid-notes{
 /*WORDS PAGE STYLING*/
 .words-container{
     grid-column: 1/-1;
+    padding: 10px;
 }
 #words-main h2{
     padding-bottom: 5px;
@@ -991,10 +1010,11 @@ p.vid-notes{
 }
 .post-content{
     line-height: 120%;
+    padding: 10px;
 }
 .words-post h3{
     font-size: 1.3em;
-    padding-bottom: 10px;
+    padding: 10px;
 }
 .post-date{
     line-height: 120%;
@@ -1008,7 +1028,7 @@ p.vid-notes{
         display: grid;
         grid-template-columns: 1fr;
         gap: 10px;
-        padding: 10px;
+        padding: 15px;
     }
     #words-main h2{
         grid-column: 1/-1;
@@ -1030,10 +1050,12 @@ p.vid-notes{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 5px;
+    padding: 10px;
 }
 #mp3-main h2{
     text-transform: lowercase;
     grid-column: 1/-1;
+    justify-self: start;
 }
 
 .song-card{
@@ -1100,7 +1122,7 @@ p.vid-notes{
 
 /* The Close Button */
 .close {
-  color: #aaa;
+  color: #9a72bf;
   float: right;
   font-size: 2em;
   font-weight: bold;

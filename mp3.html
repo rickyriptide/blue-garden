@@ -82,9 +82,8 @@
                                     this song is about the distance between months<br>
                                     that faraway look over an insurmountable thing like time and seasons and being different people<br>
                                     longing, and nostalgia<br>
-                                    it's about something you can't have,<br>
-                                    and the warmth you feel from it anyway<br>
-                                    imagined or lingering
+                                    it's about something you can't have<br>
+                                    and the warmth you feel from it anyway
                                 </p>
                                 <p>- iris</p>
                             </div>
@@ -486,5 +485,11 @@
     <script src="js/hamburger-button.js"></script>
     <script src="js/music-player.js"></script>
     <script src="js/modal.js"></script>
+    <script>
+         if(window.location.hash) {
+            var hash = window.location.hash.substring(1); //Puts hash in variable, and removes the # character
+            document.getElementById(hash).style.display = "block";
+        } 
+    </script>
 </body>
 </html>
