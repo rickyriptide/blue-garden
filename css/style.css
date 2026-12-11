@@ -986,11 +986,15 @@ p.vid-notes{
     background: linear-gradient(#5908AA, #774ca1, #a78dc1, #774ca1, #5908AA);
     box-shadow: 1px 1px 1px rgb(255, 177, 216);
 }
+.post-content{
+    line-height: 120%;
+}
 .words-post h3{
-    font-size: 1.2em;
+    font-size: 1.3em;
+    padding-bottom: 10px;
 }
 .post-date{
-    font-size: 0.75em;
+    line-height: 120%;
     text-align: end;
     color: #808080;
 }
@@ -999,15 +1003,19 @@ p.vid-notes{
 @media screen and (min-width: 1024px){
     .words-container{
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
         gap: 10px;
         padding: 10px;
     }
     #words-main h2{
         grid-column: 1/-1;
     }
+    .words-post h3{
+        font-size: 1.5em;
+    }
     .words-post{
         grid-column: span 1;
+        font-size: 1.2em;
     }
 }
 /*WORDS PAGE STYLING END*/
@@ -1091,7 +1099,7 @@ p.vid-notes{
 .close {
   color: #aaa;
   float: right;
-  font-size: 28px;
+  font-size: 2em;
   font-weight: bold;
 }
 
@@ -1165,6 +1173,9 @@ p.vid-notes{
     }
     .song-card button{
         font-size: 1.3em;
+    }
+    .modal-content{
+        margin: 15% auto;
     }
 
 }
