@@ -64,7 +64,7 @@ nav{
 .container{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr auto auto auto;
     border: 3px, solid, white;
     border-radius: 3px;
     box-shadow: 2px 3px 5px;
@@ -142,9 +142,50 @@ i{
     display: grid;
     grid-template-rows: 0.5fr 1fr 1fr 0.5fr;
 }
+.quote-text{
+    grid-row: 2/4;
+}
+.quote-name{
+    grid-row: 4/5;
+}
 
 .hot-posts{
     grid-column: 1/-1;
+    grid-row: span 2;
+}
+.hot-posts-container{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    padding: 10px 5px;
+    padding-top: 0;
+}
+.hot-posts h2{
+    grid-column: 1/-1;
+    text-align: left;
+    justify-self: start;
+}
+.hot-posts img{
+    max-width: 90%;
+    display: block;
+    margin: 5px auto;
+}
+.hot-posts .hot-card{
+    background: linear-gradient(#5908AA, #7c4cac, #9a72bf, #7c4cac, #5908AA);
+    border: 2px solid #5908AA;
+    box-shadow: 2px 2px 1px white inset;
+    filter: drop-shadow(1px 1px rgb(255, 177, 216));
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+}
+.hot-card h3{
+    font-size: 1.2em;
+    text-align: center;
+    margin-top: 5px;
 }
 
 .text-box{
@@ -209,20 +250,6 @@ strong{
     color: #4b4f4f;
     font-weight: 400;
     font-size: 1.2em;
-}
-
-.hot-posts img{
-    max-width: 20%;
-    display: inline-block;
-    margin: auto;
-}
-.hot-posts li{
-    text-align: center;
-    padding: 5px;
-}
-.hot-posts ul{
-    text-align: center;
-    padding-top: 10px;
 }
 
 .music-player{
@@ -546,19 +573,6 @@ input[type=range] {
         border:2px solid transparent;
     }
  
-    .songtitlearrow {
-        background-size:100%;
-        background-repeat:no-repeat;
-        background-image:url(https://files.catbox.moe/f5e8np.png);
-        height:21px;
-        width:21px;
-        position:fixed;
-        top:27px;
-        right:6px;
-        border:0px solid transparent;
-        border-width:0px 0px 0px 0px;
-    }
- 
     .songtitle {
         padding:5px; /* padding around song title */
         border-bottom:0px; /* border under song title */
@@ -716,7 +730,7 @@ p.vid-notes{
 @media screen and (min-width: 1024px) {
     .container{
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-rows: auto auto auto;
         margin: 30px;
     }
     header{
@@ -824,6 +838,13 @@ p.vid-notes{
     .hot-posts{
         grid-column: 1/-1;
     }
+    .hot-posts-container{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .hot-posts .hot-card{
+        max-width: 100%;
+    }
 
     .music-player{
         position: absolute;
@@ -866,9 +887,6 @@ p.vid-notes{
     background: #033335;
     padding: 10px;
 }
-.gallery-card{
-    box-shadow: 1px 1px 1px rgb(255, 177, 216);
-}
 .gallery-card:hover, .gallery-card:focus{
     filter: drop-shadow(2px 2px 2px #97e6d1);
 }
@@ -885,11 +903,13 @@ p.vid-notes{
 #gallery-main h2{
     grid-column: 1/-1;
     text-align: center;
-    padding-bottom: 0;
+    padding-bottom: 10px;
     text-transform: lowercase;
 }
 .gallery-card img, .gallery-card video{
     max-width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
     object-fit: cover;
     border: solid 2px rgb(255, 177, 216);
     border-radius: 5px;
@@ -901,8 +921,10 @@ p.vid-notes{
     padding: 5px;
     border: 1px solid #5908AA;
     border-radius: 10px;
+    object-fit: cover;
     overflow: hidden;
     background: linear-gradient(#5908AA 2%, #774ca1 10%, #a78dc1 15%, #774ca1 30%, #5908AA 85%, #774ca1, #a78dc1, #774ca1, #5908AA);
+    box-shadow: 1px 1px 1px rgb(255, 177, 216);
 }
 .gallery-card p{
     color: #ffffff;
@@ -942,13 +964,13 @@ p.vid-notes{
     grid-column: 1/-1;
 }
 #words-main h2{
-    padding-bottom: 0;
+    padding-bottom: 5px;
     text-transform: lowercase;
 }
 .words-post{
     background: #e3fff8;
     border: solid 2px rgb(255, 177, 216);
-    border-radius: 5px;
+    border-radius: 10px;
     padding: 5px;
     color: #000000;
     margin: 10px 5px;
@@ -956,9 +978,9 @@ p.vid-notes{
 .post-container{
     max-width: 100%;
     height: auto;
-    padding: 5px;
+    padding: 1px;
     border: 1px solid #5908AA;
-    margin: 5px;
+    margin: 15px 5px;
     border-radius: 20px;
     overflow: hidden;
     background: linear-gradient(#5908AA, #774ca1, #a78dc1, #774ca1, #5908AA);
@@ -1113,7 +1135,7 @@ p.vid-notes{
 .modal-content {
   position: relative;
   background-color: #fefefe;
-  margin: 15% auto;
+  margin: 25% auto;
   padding: 0;
   border: 4px outset #774ca1;
   border-radius: 10px;
