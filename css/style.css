@@ -12,6 +12,9 @@
 a:focus{
     border: 2px solid hotpink;
 }
+.lb-nav a:focus{
+    border: none;
+}
 
 .desktop-music{
     display: none;
