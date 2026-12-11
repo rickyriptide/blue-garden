@@ -1093,6 +1093,7 @@ p.vid-notes{
     padding: 5px;
 }
 .song-card button img{
+    display: block;
     max-width: 90%;
     height: auto;
     padding: 5px;
