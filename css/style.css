@@ -326,6 +326,7 @@ strong{
     border: 2px solid #033335;
     border-radius: 3px;
     background: #97e6d1;
+    color: #033335;
 
     & .line {
         width: 80%;
@@ -666,6 +667,7 @@ input[type=range] {
         display:flex;
         justify-content: space-evenly;
         padding:14px; /* padding around seeking bar */
+        color: black;
     }
  
     .current-time {
@@ -929,6 +931,7 @@ p.vid-notes{
         display: none;
     }
 
+
     .text-box{
         font-size: 1.2em;
     }
@@ -1069,7 +1072,7 @@ p.vid-notes{
 .post-date{
     line-height: 120%;
     text-align: end;
-    color: #808080;
+    color: #033335;
 }
 
 /*DESKTOP BREAKPOINT - WORDS*/
@@ -1118,7 +1121,7 @@ p.vid-notes{
     background: #ffffff44;
 }
 .song-card:hover, .song-card:focus, .song-card button:focus{
-    background: #689192;
+    background: #314647;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1173,7 +1176,7 @@ p.vid-notes{
 
 /* The Close Button */
 .close {
-  color: #9a72bf;
+  color: #824cb4;
   float: right;
   font-size: 2em;
   font-weight: bold;

@@ -61,7 +61,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal1">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         may, from october</button>
                     <!-- The Modal -->
                     <div id="modal1" class="modal">
@@ -97,7 +97,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal2">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         water always finds its way</button>
                     <!-- The Modal -->
                     <div id="modal2" class="modal">
@@ -164,7 +164,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal3">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         sepia</button>
                     <!-- The Modal -->
                     <div id="modal3" class="modal">
@@ -247,7 +247,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal4">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         i'm getting my hair cut</button>
                     <!-- The Modal -->
                     <div id="modal4" class="modal">
@@ -307,7 +307,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal5">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         if it rains</button>
                     <!-- The Modal -->
                     <div id="modal5" class="modal">
@@ -359,7 +359,7 @@
                 <div class="song-card">
                     <!-- Trigger/Open The Modal -->
                     <button class="modal-button" data-modal="#modal6">
-                        <img src="images/blue-cd.png">
+                        <img src="images/blue-cd.png" alt="blue-toned CD">
                         good water (intro)</button>
                     <!-- The Modal -->
                     <div id="modal6" class="modal">
@@ -432,7 +432,8 @@
                         <div class="seeking">
                                     <div class="current-time">00:00</div>
             
-                                    <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+                                    <label for="music-seeker" class="sr-only">Seeking</label>
+                                    <input id="music-seeker" type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
             
                                     <div class="total-duration">0:00</div>
                                 </div>

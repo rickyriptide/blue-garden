@@ -237,7 +237,8 @@
                         <div class="seeking">
                                     <div class="current-time">00:00</div>
             
-                                    <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+                                    <label for="music-seeker" class="sr-only">Seeking</label>
+                                    <input id="music-seeker" type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
             
                                     <div class="total-duration">0:00</div>
                                 </div>
