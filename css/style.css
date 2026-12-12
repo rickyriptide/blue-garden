@@ -1152,7 +1152,7 @@ p.vid-notes{
     padding: 5px;
     margin: 0 auto;
 }
-.song-card h4{
+.song-card .lyrics{
     font-family: inherit;
     font-size: 1.2em;
     color: #4B4F4F;
